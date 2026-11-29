@@ -5,7 +5,8 @@ link, plus an optional Zoom VTT transcript), rates it **Poor / Average / Good / 
 explains the verdict with **specific, timestamped observations**: strengths, weaknesses, and a
 concrete suggestion for each weakness.
 
-- Hosted app: _URL to be added after deployment_
+- Hosted app: https://humanityai-mtq4srsdpg9f9zlcw6p54a.streamlit.app/ (upload the Zoom VTT with the
+  recording for the fastest, most accurate result)
 - The 7-dimension rubric (D1 Opening & rapport, D2 Inclusion, D3 Delivery, D4 Closure & homework,
   D5 Energy & warmth, D6 Visual presentation, D7 Audio/video quality) was derived from reviewer
   feedback on labelled classes. See `docs/rubric.md`.
