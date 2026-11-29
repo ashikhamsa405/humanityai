@@ -1,0 +1,28 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:04.000
+Tavish Oonaghly: Hello Orrin, hello Bexley, good morning!
+
+00:00:05.000 --> 00:00:40.000
+Orrin Valcourt: I played so many games yesterday and I won all of them and then I played more and more and more.
+
+00:00:41.000 --> 00:01:20.000
+Orrin Valcourt: And then my cousin came and we played again, and I won again, it was really fun to play.
+
+00:01:21.000 --> 00:01:25.000
+Tavish Oonaghly: Very good Orrin! Bexley, what did you play?
+
+00:01:26.000 --> 00:01:28.000
+Bexley Strand: Nothing.
+
+00:01:29.000 --> 00:01:33.000
+Audio shared by Tavish Oonaghly: Welcome to the lesson on pins.
+
+00:01:40.000 --> 00:01:45.000
+Tavish Oonaghly: Bexley, which piece is pinned here? Orrin, do you agree?
+
+00:01:46.000 --> 00:02:30.000
+Orrin Valcourt: Yes I agree and I also think the bishop is pinned and the rook is also there and the queen too.
+
+00:02:31.000 --> 00:02:35.000
+Tavish Oonaghly: Excellent. Goodbye everyone, see you!

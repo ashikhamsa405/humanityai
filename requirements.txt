@@ -1,0 +1,13 @@
+groq>=0.13
+pydantic>=2.7
+streamlit>=1.40
+faster-whisper>=1.1
+av>=13.0
+imageio-ffmpeg>=0.5
+numpy>=1.26
+soundfile>=0.12
+praat-parselmouth>=0.4
+pillow>=10.0
+gdown>=5.2
+pytest>=8.0
+opencv-python-headless>=4.10

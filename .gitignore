@@ -1,0 +1,27 @@
+# Confidential class data — never commit
+data/
+*.mp4
+*.m4a
+*.wav
+*.mp3
+*.vtt
+frames/
+
+# Secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Raw AI logs (commit only redacted exports under ai-logs/redacted/)
+ai-logs/raw/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# Local Claude settings
+.claude/settings.local.json

@@ -1,0 +1,14 @@
+[server]
+# Class recordings are 50-350 MB. Uploads are held in memory by Streamlit, so keep this
+# below the Community Cloud RAM ceiling (~2.7 GB) with headroom for ASR.
+maxUploadSize = 400
+headless = true
+runOnSave = false
+
+[browser]
+# No usage analytics: recordings involve children (see README, data handling).
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+showErrorDetails = false
