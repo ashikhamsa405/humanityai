@@ -1,27 +1,9 @@
-# Approach (≤300 words)
+Approach: The reviewer feedback shows quality depends on how a class is run, not the chess, so I built a 7-part rubric: rapport, inclusion, delivery, closing/homework, warmth, on-screen presentation and AV quality. The app reads the Zoom transcript (or uses Groq Whisper if none), voice prosody and local OpenCV checks on video frames. Code computes hard facts: closing and homework, personal questions in the first 10 minutes, "can you hear me" cues, camera/lighting and student talk rate. An open model (gpt-oss-120b, Groq free tier) scores the softer parts and writes timestamped observations. Code derives the label, applies caps and drops any quote not found in the evidence.
 
-**Approach.** Studying the labelled recordings against the reviewers' feedback showed they judge how a
-class is run, not the chess, so I built a seven-dimension rubric: rapport, inclusion, delivery, closing and homework, warmth, on-screen presentation, and
-audio/video quality. The pipeline extracts evidence: the Zoom transcript (or Groq Whisper when none
-is supplied), voice prosody, and local OpenCV checks on sampled frames. Code computes the hard facts:
-closing and homework, personal questions in the first ten minutes, "can you hear me?" cues, camera
-and lighting ratios, and student talk rate. An open-weight model (gpt-oss-120b on Groq's free tier)
-scores the qualitative dimensions and writes timestamped observations. Code then derives the label
-from the scores, applies caps, and drops unverifiable quotes.
+What worked: Closing/homework separated Poor classes, early personal rapport marked Excellent, and AV cues flagged quality-issue classes. Fresh leave-one-out runs: 13/20 exact, 17/20 within one level. Every observation cites a timestamp or metric; no fabricated quotes.
 
-**What worked.** Closing and homework separated Poor classes, early personal rapport separated
-Excellent ones, and audio-trouble cues flagged quality-issue classes. In fresh leave-one-out runs
-13/20 labels were exact, 17/20 were within one level, and the mean absolute error was 0.50. Every
-observation cites a timestamp or metric, and no fabricated quote reached the output.
+What failed: Counting named questions or praise words misled. Letting the model pick the label was unstable, so code now computes it. The final rule replays at 19/20 within one level, but was tuned on the same 10 recordings. Testing exposed a gap that sent one child's first name to Groq; an audit caught it and it was fixed.
 
-**What failed.** Counting named questions and praise words was misleading. Letting the model choose
-the label made results unstable, so the label is now computed in code. The final rules replay at
-19/20 within one level, but their thresholds were tuned on the same ten recordings. During testing a
-pseudonymisation gap sent one child's first name to Groq. An audit caught it and I fixed it.
+Limitations: Only 10 labelled examples, so generalisation is unproven; Good is rarely predicted; visual checks miss logo tiles and backgrounds; free-tier limits can switch to a weaker fallback model; the no-transcript path is untested on real audio.
 
-**Limitations.** Ten labelled examples means generalisation is unproven, and Good is rarely
-predicted. The visual checks miss logo tiles and backgrounds. Free-tier limits can trigger a weaker
-fallback model. The no-transcript path is untested on real audio.
-
-**Data handling.** Video frames never leave the server. Audio goes to Groq only without a transcript.
-Only pseudonymised text and metrics reach the LLM.
+Data handling: Video never leaves the server, audio goes to Groq only without a transcript, and the LLM sees only pseudonymised text and metrics.

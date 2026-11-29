@@ -661,3 +661,23 @@ Meanwhile, the privacy re-audit (offline prompt build, evidence, git, app text).
 ## Claude
 
 *[Shell: Run demos through app (fallback expected)]*
+
+## Claude
+
+*[Write: C:\Users\<user>\AppData\Local\Temp\claude\4635d22f7e722904\5c8b43fc-5b81-44c7-82f8-b935d8142e7f\scratchpad\demo_check.py]*
+
+## Claude
+
+*[Shell: Check demo outputs quality and names]*
+
+## Claude
+
+*[Write: D:\projects\humanity\docs\eval\2026-11-29-v1.5.md]*
+
+## Claude
+
+*[Shell: Audit v1.5 report for names]*
+
+## Claude
+
+*[Tool: SubagentHandback]*
